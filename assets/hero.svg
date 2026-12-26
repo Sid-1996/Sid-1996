@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Sid — 化繁為簡</title>
+  <desc id="desc">把複雜的事情，變成簡單好用的東西。I turn ideas into things people can actually use, whatever shape they need to take.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="0.92" cy="-0.1" r="0.75">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="-0.05" cy="1.1" r="0.7">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="418" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="#0d1117"/>
+    <rect width="1200" height="420" fill="url(#glowViolet)"/>
+    <rect width="1200" height="420" fill="url(#glowTeal)"/>
+
+    <!-- scattered nodes converging into one core: complexity -> simplicity -->
+    <g fill="none" stroke="#58a6ff" stroke-opacity="0.38" stroke-width="1.6" stroke-dasharray="6 9">
+      <path d="M700 62 C 830 84, 940 140, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="2.4s" repeatCount="indefinite"/></path>
+      <path d="M676 168 C 800 176, 930 192, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="2.8s" repeatCount="indefinite"/></path>
+      <path d="M706 330 C 836 306, 942 256, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="2.6s" repeatCount="indefinite"/></path>
+      <path d="M792 34 C 888 92, 962 152, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="3.1s" repeatCount="indefinite"/></path>
+      <path d="M772 382 C 876 338, 958 272, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="2.9s" repeatCount="indefinite"/></path>
+      <path d="M884 66 C 950 116, 994 164, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="3.3s" repeatCount="indefinite"/></path>
+      <path d="M862 356 C 934 310, 986 258, 1024 210"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="2.5s" repeatCount="indefinite"/></path>
+    </g>
+    <g>
+      <circle cx="700" cy="62" r="6" fill="#8b949e"><animate attributeName="cy" values="62;54;62" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="676" cy="168" r="7" fill="#a78bfa"><animate attributeName="cy" values="168;176;168" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="706" cy="330" r="6" fill="#8b949e"><animate attributeName="cy" values="330;322;330" dur="5.4s" repeatCount="indefinite"/></circle>
+      <circle cx="792" cy="34" r="5" fill="#2dd4bf"><animate attributeName="cy" values="34;42;34" dur="4.6s" repeatCount="indefinite"/></circle>
+      <circle cx="772" cy="382" r="6.5" fill="#8b949e"><animate attributeName="cy" values="382;374;382" dur="5.8s" repeatCount="indefinite"/></circle>
+      <circle cx="884" cy="66" r="5" fill="#a78bfa"><animate attributeName="cy" values="66;58;66" dur="5.2s" repeatCount="indefinite"/></circle>
+      <circle cx="862" cy="356" r="5" fill="#2dd4bf"><animate attributeName="cy" values="356;364;356" dur="4.8s" repeatCount="indefinite"/></circle>
+      <circle cx="806" cy="252" r="4.5" fill="#8b949e"><animate attributeName="cy" values="252;244;252" dur="6.2s" repeatCount="indefinite"/></circle>
+      <circle cx="922" cy="292" r="4.5" fill="#2dd4bf"><animate attributeName="cy" values="292;300;292" dur="5.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <circle cx="1024" cy="210" r="40" fill="none" stroke="url(#accent)" stroke-width="3.5">
+      <animate attributeName="r" values="40;48;40" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.95;0.5;0.95" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1024" cy="210" r="11" fill="url(#accent)"/>
+
+    <!-- text -->
+    <g font-family="'Segoe UI','Noto Sans TC','Microsoft JhengHei',sans-serif">
+      <text x="64" y="86" font-family="Consolas,'Courier New',monospace" font-size="19" letter-spacing="7" fill="#2dd4bf">SID · 化繁為簡</text>
+      <text x="62" y="168" font-size="76" font-weight="700" fill="#e6edf3">Hi, I'm <tspan fill="url(#accent)">Sid</tspan></text>
+      <text x="64" y="222" font-size="31" fill="#e6edf3">把複雜的事情，變成簡單好用的東西。</text>
+      <text x="64" y="264" font-size="21" fill="#9aa7b4">I turn ideas into things people can actually use —</text>
+      <text x="64" y="294" font-size="21" fill="#9aa7b4">whatever shape they need to take.</text>
+      <g font-size="19" fill="#c9d1d9">
+        <rect x="64" y="326" width="96" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/>
+        <text x="112" y="352" text-anchor="middle">好奇心</text>
+        <rect x="172" y="326" width="96" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/>
+        <text x="220" y="352" text-anchor="middle">動手做</text>
+        <rect x="280" y="326" width="96" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/>
+        <text x="328" y="352" text-anchor="middle">解問題</text>
+        <rect x="388" y="326" width="116" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/>
+        <text x="446" y="352" text-anchor="middle">持續探索</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="24" fill="none" stroke="#2a3350" stroke-width="2"/>
+</svg>
