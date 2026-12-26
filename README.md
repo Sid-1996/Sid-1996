@@ -1,14 +1,10 @@
-# Hi there, I'm Sid 👋
+<p align="center">
+  <img src="assets/hero.svg" alt="Hi, I'm Sid — 化繁為簡：把複雜的事情，變成簡單好用的東西" width="100%" />
+</p>
 
-**化繁為簡，讓工具回到「幫你省事」這件事本身。**
-
-**Simplify complexity. Make tools work for you, not the other way around.**
-
-我是一名獨立開發者，專注於桌面自動化、OCR 視覺辨識、瀏覽器擴充與實用型網頁工具。擅長將重複繁瑣的操作壓縮成一鍵式解決方案，從需求到釋出完整負責，也特別在意 GUI 是否一看就會用、一用就順手。
-
-I'm an independent developer focused on desktop automation, OCR-based screen understanding, browser extensions, and practical web tools. I compress repetitive tasks into one-click solutions — owning the full cycle from idea to release, with interfaces that feel natural from the first click.
-
-🌐 [Sid Automation Lab](https://sid-1996.github.io/sid-automation-lab/) · 📘 [Facebook](https://www.facebook.com/talksometingshit)
+<p align="center">
+  🌐 <a href="https://sid-1996.github.io/sid-automation-lab/">Sid Automation Lab</a> · 📘 <a href="https://www.facebook.com/talksometingshit">Facebook</a>
+</p>
 
 ---
 
